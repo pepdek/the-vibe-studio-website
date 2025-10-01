@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Vibe Studio - We code vibes.</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <h1 class="logo">THE VIBE STUDIO</h1>
+                <nav class="nav">
+                    <a href="#work">WORK</a>
+                    <a href="#process">PROCESS</a>
+                    <a href="#contact">CONTACT</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <h1 class="hero-title">We code vibes.</h1>
+                    <p class="hero-subtitle">Custom-coded brand experiences in 7 days.</p>
+                    <div class="hero-cta">
+                        <button class="cta-button">START PROJECT — $3,500</button>
+                        <div class="countdown-container">
+                            <p class="countdown-label">NEXT AVAILABLE SLOT IN:</p>
+                            <div class="countdown" id="countdown">
+                                <span class="time-unit"><span id="days">02</span>D</span>
+                                <span class="time-unit"><span id="hours">14</span>H</span>
+                                <span class="time-unit"><span id="minutes">32</span>M</span>
+                                <span class="time-unit"><span id="seconds">18</span>S</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="grid-overlay"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="work">
+        <div class="container">
+            <h2 class="section-title">SELECTED WORK</h2>
+            <div class="portfolio-carousel">
+                <div class="portfolio-item" data-project="1">
+                    <div class="portfolio-image">
+                        <div class="placeholder-image"></div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>BRUTALIST COFFEE CO.</h3>
+                        <p>E-COMMERCE / BRANDING</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-project="2">
+                    <div class="portfolio-image">
+                        <div class="placeholder-image"></div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>MINIMAL ARCHITECTURE</h3>
+                        <p>PORTFOLIO / SHOWCASE</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-project="3">
+                    <div class="portfolio-image">
+                        <div class="placeholder-image"></div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>DIGITAL AGENCY X</h3>
+                        <p>CORPORATE / LANDING</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process" id="process">
+        <div class="container">
+            <h2 class="section-title">HOW IT WORKS</h2>
+            <div class="process-grid">
+                <div class="process-day">
+                    <div class="day-number">00</div>
+                    <h3>BRIEF & DISCOVERY</h3>
+                    <p>Share your vision, brand assets, and requirements. We align on scope and timeline.</p>
+                </div>
+                <div class="process-day">
+                    <div class="day-number">01</div>
+                    <h3>DESIGN SYSTEM</h3>
+                    <p>Create visual identity, typography, and component library based on your brand.</p>
+                </div>
+                <div class="process-day">
+                    <div class="day-number">02</div>
+                    <h3>WIREFRAMES</h3>
+                    <p>Structure information architecture and user experience flows.</p>
+                </div>
+                <div class="process-day">
+                    <div class="day-number">03</div>
+                    <h3>VISUAL DESIGN</h3>
+                    <p>High-fidelity mockups with precise attention to detail and aesthetics.</p>
+                </div>
+                <div class="process-day">
+                    <div class="day-number">04</div>
+                    <h3>DEVELOPMENT</h3>
+                    <p>Clean, semantic code with modern frameworks and optimization.</p>
+                </div>
+                <div class="process-day">
+                    <div class="day-number">05</div>
+                    <h3>INTEGRATION</h3>
+                    <p>CMS setup, animations, and third-party service connections.</p>
+                </div>
+                <div class="process-day">
+                    <div class="day-number">06</div>
+                    <h3>TESTING & QA</h3>
+                    <p>Cross-browser testing, performance optimization, and bug fixes.</p>
+                </div>
+                <div class="process-day">
+                    <div class="day-number">07</div>
+                    <h3>LAUNCH & HANDOFF</h3>
+                    <p>Live deployment, documentation, and complete project transfer.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Revision Request Toggle -->
+    <div class="revision-toggle">
+        <button class="revision-btn" id="revisionBtn">REQUEST REVISION</button>
+        <div class="revision-panel" id="revisionPanel">
+            <div class="revision-content">
+                <h3>REVISION REQUEST</h3>
+                <textarea placeholder="Describe the changes you'd like to see..." rows="4"></textarea>
+                <div class="revision-actions">
+                    <button class="submit-revision">SUBMIT</button>
+                    <button class="cancel-revision" id="cancelRevision">CANCEL</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <div class="container">
+            <div class="faq-grid">
+                <div class="faq-column">
+                    <h2>FAQ</h2>
+                    <div class="faq-item">
+                        <h3>What's included?</h3>
+                        <p>Complete website design and development, responsive across all devices, basic SEO optimization, and 30 days of support.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>What if I need changes?</h3>
+                        <p>2 rounds of revisions are included. Additional changes can be requested for $500 per round.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>Do you provide hosting?</h3>
+                        <p>We deploy to your preferred hosting platform. Hosting costs are separate and handled by you.</p>
+                    </div>
+                </div>
+                <div class="legal-column">
+                    <h2>LEGAL</h2>
+                    <div class="legal-links">
+                        <a href="#" class="legal-link">CLIENT CONTRACT</a>
+                        <a href="#" class="legal-link">NON-DISCLOSURE AGREEMENT</a>
+                        <a href="#" class="legal-link">INTELLECTUAL PROPERTY TRANSFER</a>
+                        <a href="#" class="legal-link">TERMS OF SERVICE</a>
+                        <a href="#" class="legal-link">STRIPE CHECKOUT</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <p>THE VIBE STUDIO © 2024</p>
+                    <p>CRAFTED WITH PRECISION</p>
+                </div>
+                <div class="footer-contact">
+                    <p>HELLO@THEVIBESTUDIO.COM</p>
+                    <p>+1 (555) 123-4567</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
